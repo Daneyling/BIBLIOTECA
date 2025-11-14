@@ -1,0 +1,111 @@
+
+:root {
+  --pdt-color-bg: #faf5ff;
+  --pdt-color-primary: #c084fc;
+  --pdt-color-accent: #a855f7;
+  --pdt-color-text: #1f2937;
+}
+
+/* ======= GENERAL ======= */
+body {
+  background-color: var(--pdt-color-bg);
+  font-family: "Inter", sans-serif;
+  color: var(--pdt-color-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* ======= CABECERA ======= */
+header {
+  background: linear-gradient(90deg, var(--pdt-color-primary), var(--pdt-color-accent));
+  color: white;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin-top: 0.3rem;
+  font-weight: 400;
+}
+
+/* ======= BOTONES DECORATIVOS ======= */
+.btn {
+  background-color: var(--pdt-color-primary);
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--pdt-color-accent);
+  transform: scale(1.05);
+}
+
+/* ======= TARJETAS ======= */
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 900px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ======= TABLAS ======= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+thead {
+  background-color: var(--pdt-color-accent);
+  color: white;
+}
+
+th, td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+  background-color: #f3e8ff;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f3e8ff;
+  color: #6b21a8;
+  font-size: 0.9rem;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+  .card {
+    padding: 1rem;
+  }
+  table {
+    font-size: 0.9rem;
+  }
+}

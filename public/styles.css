@@ -1,0 +1,194 @@
+/* ======= VARIABLES ======= */
+:root {
+  --color-bg: #f9f7fc;
+  --color-primary: #8b5cf6;
+  --color-primary-light: #a78bfa;
+  --color-secondary: #f4f4f5;
+  --color-danger: #ef4444;
+  --color-text: #1f2937;
+  --radius: 8px;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ======= RESETEO ======= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ======= CONTENEDORES ======= */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  color: var(--color-primary);
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+}
+
+main {
+  flex: 1;
+}
+
+/* ======= TARJETAS ======= */
+.card {
+  background-color: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+}
+
+.card h2 {
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+/* ======= FORMULARIOS ======= */
+form .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+input,
+select {
+  border: 1px solid #d1d5db;
+  border-radius: var(--radius);
+  padding: 0.6rem;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--color-primary-light);
+  outline: none;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+/* ======= BOTONES ======= */
+button {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: var(--color-primary-light);
+  transform: scale(1.02);
+}
+
+button.secondary {
+  background-color: var(--color-secondary);
+  color: #374151;
+}
+
+button.secondary:hover {
+  background-color: #e5e7eb;
+}
+
+button.btn-danger {
+  background-color: var(--color-danger);
+}
+
+button.btn-danger:hover {
+  background-color: #f87171;
+}
+
+/* ======= TABLAS ======= */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: var(--color-primary-light);
+  color: white;
+}
+
+th, td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.row-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+/* ======= FOOTER ======= */
+.footer {
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 600px) {
+  form .grid {
+    grid-template-columns: 1fr;
+  }
+}
